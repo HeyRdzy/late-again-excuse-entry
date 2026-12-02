@@ -2,11 +2,11 @@ import { mkdirSync, writeFileSync } from "node:fs";
 
 // One line, under 160 characters: the funniest excuse for being late to work.
 // The line is built from its two beats, so the structure is visible in the code:
-//   Beat 1 — the penalty: payroll docked me at 8:00 for being late.
-//   Beat 2 — the overturn: the penalty became a reward, overtime for the appeal.
+//   Beat 1 — the penalty, yesterday: payroll docked me 10 minutes.
+//   Beat 2 — the overturn, this morning: two hours appealing it, paid overtime for both.
 const opener = "Sorry I'm late";
-const beat1 = "payroll docked me at 8:00 for being late";
-const beat2 = "then paid me overtime for the appeal";
+const beat1 = "payroll docked me 10 minutes yesterday";
+const beat2 = "so I spent two hours appealing it and they paid me overtime for both hours";
 
 const entry = `${opener} — ${beat1}, ${beat2}.`;
 
